@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data / indexes
+data/raw_docs/*
+data/faiss_index/*
+!data/raw_docs/.gitkeep
+!data/faiss_index/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

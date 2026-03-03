@@ -1,0 +1,10 @@
+[
+  {
+    "id": "q1",
+    "question": "Put your question here",
+    "expected_contains": ["a key phrase you expect in the answer"],
+    "evidence_hint": [
+      {"source": "your.pdf", "page": 1}
+    ]
+  }
+]
